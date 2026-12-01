@@ -3,7 +3,7 @@ set -Eeuo pipefail
 
 declare -A aliases=(
 	[11.1]='11 latest'
-	[10.2]='10'
+	[10.0]='10'
 )
 
 self="$(basename "$BASH_SOURCE")"
